@@ -6,8 +6,16 @@ description: Some code history of changes
 draft: false
 tags: ["Some code", "History"]
 order: 1
-date: 2024-08-02
+date: 2026-11-29
 ---
+
+## 2026-11-29, 1.0.10
+
+- Third party components update
+- Added Support for MS Office 365 email notifications
+- Improved sqlite performance
+- Updated actions code
+- Various small bug fixes and improvements
 
 ## 2024-08-02, 1.0.9
 
